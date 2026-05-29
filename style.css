@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(
+    150deg,
+    rgba(238, 174, 202, 1) 0%,
+    rgba(226, 176, 206, 1) 13%,
+    rgba(178, 183, 223, 1) 67%,
+    rgba(167, 184, 227, 1) 79%,
+    rgba(148, 187, 233, 1) 100%
+  );
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color:black;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.5);
+  padding: 10px 25px;
+  border-radius: 10px;
+  width: 490px;
+}
+
+.container h1 {
+  color: white;
+  text-align: center;
+  margin: 20px;
+}
+
+
+.box{
+    width: 100%;
+    display: flex;
+}
+
+.box div{
+    width: 100%;
+}
+
+select{
+    width: 95%;
+    height: 40px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background-color: rgba(148,187,233,1);
+    border-radius: 10px;
+    border: none;
+    color: black;
+    outline: none;
+    margin: 5px;
+    padding: 5px;
+    font-size: 18px;
+}
+
+input{
+    width: 95%;
+    height: 40px;
+    background: rgba(178, 183, 223, 1);
+    border-radius: 10px;
+    border: none;
+    margin: 5px;
+    padding: 5px;
+    outline: none;
+    font-size: 16px;
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+}
+
+button{
+    width: 50%;
+    height: 40px;
+    background-color:rgba(238, 174, 202, 1) ;
+    border: none;
+    border-radius: 10px;
+    margin: 5px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+button:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+#msg{
+    text-align: center;
+    color: red;
+    margin: 12px ;
+}
